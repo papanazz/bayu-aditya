@@ -84,7 +84,7 @@ Currently building and documenting projects around:
 
 I'm documenting my engineering journey and sharing practical lessons around.
 
-comming soon...
+coming soon...
 
 ---
 
