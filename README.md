@@ -1,53 +1,63 @@
 # Hi, I'm Bayu 👋
 
-I'm an Engineering Leader with over 16 years of experience building scalable software systems across banking, financial services, and e-commerce industries.
+I'm an **Engineering Leader** with over **16 years of experience** building scalable software systems across banking, financial services, and e-commerce industries.
 
 Throughout my career, I've worked across different engineering roles — from software development and system analysis to technical leadership — gaining experience in building reliable backend platforms, leading large-scale technical initiatives, and helping engineers grow.
 
 I enjoy solving complex engineering problems while creating leverage through technology, engineering practices, and collaboration.
 
-## Engineering Philosophy
-
-I enjoy building systems that are reliable, scalable, and easy for engineers to operate.
-
-I believe great engineering is not only about writing code, but also about creating standards, improving developer experience, and enabling teams to move faster with confidence.
+---
 
 ## 🚀 What I Do
 
-- Backend Engineering
-- Distributed Systems
-- Platform Engineering
-- System Architecture
-- Cloud Infrastructure
-- Engineering Leadership
-- Technical Mentoring
+My experience focuses on:
 
-## 🛠 Tech Stack
+- Distributed Systems and Backend Architecture
+- Platform Engineering and Developer Experience
+- Large-scale System Migration
+- Performance Optimization and Scalability
+- Cloud Infrastructure and Cost Optimization
+- Observability and Reliability Engineering
+- Engineering Leadership and Technical Mentoring
 
-### Primary Language
+---
+
+## 💡 Engineering Philosophy
+
+I believe great engineering is not only about writing high-quality software, but also about creating an environment where teams can build, learn, and deliver with confidence.
+
+The most impactful solutions are those that improve not only the system itself, but also enable engineers and teams to move faster, make better decisions, and solve bigger problems.
+
+---
+
+## 🛠 Technologies
+
+### Primary
 
 - Go
 
-### Previous Experience
+### Previous Production Experience
 
 - Java
 - C#
 - PHP
 
-### Architecture
+### Backend & Architecture
 
-- REST APIs
+- REST API
 - gRPC
-- Distributed Systems
-- Event-Driven Architecture
 - Microservices
+- Event-Driven Architecture
+- Distributed Systems
 
-### Database
+### Data & Infrastructure
 
 - PostgreSQL
-- Redis
 - MySQL
-- Elasticsearch
+- MariaDB
+- Redis
+- Docker
+- Kubernetes
 
 ### Observability
 
@@ -56,35 +66,37 @@ I believe great engineering is not only about writing code, but also about creat
 - Grafana
 - Jaeger
 
-### Infrastructure
-
-- Docker
-- Kubernetes
-
-## 🌱 Currently Exploring
-
-- Distributed System Design
-- Event-Driven Architecture
-- Platform Engineering
-- Engineering Management
-- Software Architecture
+---
 
 ## 📌 Featured Projects
 
-- Loan Management API
-- Authentication Service
-- Distributed Cache Demo
-- Engineering Notes
+Currently building and documenting projects around:
+
+- Backend Systems
+- Distributed Architecture
+- Authentication and Authorization
+- Platform Engineering
+- Software Design Practices
+
+---
 
 ## ✍️ Technical Writing
 
-Coming soon...
+I'm documenting my engineering journey and sharing practical lessons around.
 
-I'm documenting lessons learned from building scalable backend systems, platform engineering, and software architecture.
+comming soon...
 
-## 🤝 Connect
+---
 
-LinkedIn:
-linkedin.com/in/bayu-aditya-b355a618
+## 🤝 Let's Connect
 
-Always happy to discuss backend engineering, distributed systems, and engineering leadership.
+Always interested in discussing:
+
+- Software architecture
+- Distributed systems
+- Engineering leadership
+- Building high-performing engineering teams
+
+Connect with me on LinkedIn:
+
+🔗 [LinkedIn](https://www.linkedin.com/in/bayu-aditya-b355a618/)
